@@ -1,0 +1,4 @@
+# Copiar a .dev.vars (gitignored) para desarrollo local con `wrangler dev`.
+# Generar un secreto fuerte, p.ej.:
+#   openssl rand -base64 48
+JWT_SECRET="cambia_este_valor_por_uno_aleatorio_de_al_menos_32_bytes"

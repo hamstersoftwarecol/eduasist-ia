@@ -1,0 +1,32 @@
+name = "eduasist-api"
+main = "src/index.ts"
+compatibility_date = "2024-11-06"
+compatibility_flags = ["nodejs_compat"]
+
+# ---------- Variables públicas ----------
+[vars]
+ENVIRONMENT = "production"
+JWT_ISSUER = "eduasist-ia"
+# JWT_SECRET se configura como secret:
+#   wrangler secret put JWT_SECRET
+
+# ---------- D1 ----------
+[[d1_databases]]
+binding = "DB"
+database_name = "eduasist_db"
+database_id = "27206b97-7c57-4dce-a2c1-ce65ad2ebc16"
+migrations_dir = "src/db/migrations"
+
+# ---------- KV ----------
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "61a1c5bc85234c30b08f3283a63fd408"
+
+# ---------- R2 ----------
+[[r2_buckets]]
+binding = "MATERIALS"
+bucket_name = "eduasist-materials"
+
+# ---------- Workers AI ----------
+[ai]
+binding = "AI"

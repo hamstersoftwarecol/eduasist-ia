@@ -1,0 +1,22 @@
+{
+  "name": "eduasist-ia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Asistente virtual con IA para refuerzo académico - INEM Francisco José de Caldas",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev:api": "pnpm --filter @eduasist/api dev",
+    "dev:web": "pnpm --filter @eduasist/web dev",
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "deploy:api": "pnpm --filter @eduasist/api deploy",
+    "deploy:web": "pnpm --filter @eduasist/web deploy",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "db:migrate:local": "pnpm --filter @eduasist/api db:migrate:local",
+    "db:migrate:remote": "pnpm --filter @eduasist/api db:migrate:remote"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
